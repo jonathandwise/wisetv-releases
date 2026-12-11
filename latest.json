@@ -1,0 +1,8 @@
+{
+  "versionCode": 38,
+  "versionName": "1.0.38",
+  "apk": "WiseTV-1.0.38.apk",
+  "sha256": "07421992a24f1bbc0b4cd752b85357fc9125774b8e3106a8315f8ad928686d9c",
+  "size": 13034074,
+  "notes": "Pause and rewind live TV (timeshift, kept in your network folder), and catch-up: watch past programs on channels that offer it"
+}
