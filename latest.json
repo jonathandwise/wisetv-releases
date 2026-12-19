@@ -1,0 +1,8 @@
+{
+  "versionCode": 54,
+  "versionName": "1.0.54",
+  "apk": "WiseTV-1.0.54.apk",
+  "sha256": "bcacd2a927d43d579bf657d76bc20fe9396373d940f96165063b2442962ad2c8",
+  "size": 13088129,
+  "notes": "Catch-up lists now go right up to the show that's on, even when your provider's own list is hours behind. Fast-forward a show that's still on as far as live TV and it switches to the channel (a mark on the bar shows where live is). Menu (\u2261) > Live TV goes there any time."
+}
